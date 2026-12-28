@@ -1,0 +1,22 @@
+{
+  "name": "wt2-21-muratbek",
+  "version": "3.0.0",
+  "description": "Web Technologies 2 Assignment 3 - Variant 21: Coworking and Meeting Rooms (Express 5 + PostgreSQL + External API)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:setup": "node db/setup.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ejs": "^7.0.2",
+    "express": "^5.0.0",
+    "pg": "^8.13.3"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
